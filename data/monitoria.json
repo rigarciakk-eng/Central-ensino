@@ -1,0 +1,64 @@
+
+
+[
+  {
+    "id": 1,
+    "categoria": "Objetivo da Monitoria",
+    "pergunta": "Qual é o objetivo da monitoria?",
+    "criterio": "Garantir que o operador compreenda corretamente a necessidade do cliente, realize as validações obrigatórias, siga os procedimentos internos, utilize corretamente os sistemas corporativos e forneça orientações assertivas."
+  },
+  {
+    "id": 2,
+    "categoria": "Princípios da Monitoria",
+    "pergunta": "O que deve ser observado em todos os atendimentos?",
+    "criterio": "Sondagem adequada, compreensão do problema, validações em sistema, orientação correta, direcionamento adequado e registro completo das informações."
+  },
+  {
+    "id": 3,
+    "categoria": "Compreensão da Solicitação",
+    "pergunta": "Como avaliar a compreensão do operador?",
+    "criterio": "Validar se o operador identificou corretamente o produto, sistema, processo e necessidade apresentada antes de iniciar qualquer tratativa."
+  },
+  {
+    "id": 4,
+    "categoria": "Validações Obrigatórias",
+    "pergunta": "O que deve ser validado antes de qualquer direcionamento?",
+    "criterio": "Dados cadastrais, matrícula, situação acadêmica, licença, acessos, evidências e demais regras previstas no procedimento."
+  },
+  {
+    "id": 5,
+    "categoria": "Pontuação",
+    "pergunta": "Quando marcar SIM?",
+    "criterio": "Quando o operador executar corretamente todas as etapas previstas no procedimento operacional, realizar as validações necessárias e fornecer a tratativa adequada."
+  },
+  {
+    "id": 6,
+    "categoria": "Pontuação",
+    "pergunta": "Quando marcar NÃO?",
+    "criterio": "Quando houver ausência de validações obrigatórias, direcionamento incorreto, abertura de chamado indevida, informação incorreta ou descumprimento do procedimento."
+  },
+  {
+    "id": 7,
+    "categoria": "Erros Críticos",
+    "pergunta": "Quais situações devem ter atenção especial?",
+    "criterio": "Direcionamento incorreto, falha de segurança, alteração cadastral sem validação, abertura de chamado indevida, ausência de evidências obrigatórias e orientação contrária ao procedimento."
+  },
+  {
+    "id": 8,
+    "categoria": "Boas Práticas",
+    "pergunta": "Quais comportamentos demonstram excelência operacional?",
+    "criterio": "Antecipar dúvidas do usuário, explicar o procedimento com clareza, registrar corretamente a tratativa, utilizar linguagem profissional e garantir o entendimento do cliente."
+  },
+  {
+    "id": 9,
+    "categoria": "Critérios de Qualidade",
+    "pergunta": "O que caracteriza um atendimento de qualidade?",
+    "criterio": "Assertividade, cordialidade, domínio do processo, aplicação correta dos fluxos e resolução ou encaminhamento adequado da demanda."
+  },
+  {
+    "id": 10,
+    "categoria": "Resultado Esperado",
+    "pergunta": "Qual deve ser o resultado final da monitoria?",
+    "criterio": "Identificar oportunidades de melhoria, reforçar boas práticas, corrigir desvios operacionais e promover a padronização dos atendimentos."
+  }
+]

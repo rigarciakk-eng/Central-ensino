@@ -1,0 +1,42 @@
+[
+    {
+        "nome":"Academia Digital",
+        "arquivo":"academia-digital"
+    },
+    {
+        "nome":"Einstein Prepara",
+        "arquivo":"einstein-prepara"
+    },
+    {
+        "nome":"Cursos Informais",
+        "arquivo":"cursos-informais"
+    },
+    {
+        "nome":"ETIM",
+        "arquivo":"etim"
+    },
+    {
+        "nome":"Técnico",
+        "arquivo":"tecnico"
+    },
+    {
+        "nome":"Graduação",
+        "arquivo":"graduacao"
+    },
+    {
+        "nome":"Pós-Graduação",
+        "arquivo":"pos-graduacao"
+    },
+    {
+        "nome":"Mestrado / Doutorado",
+        "arquivo":"mestrado-doutorado"
+    },
+    {
+        "nome":"Aprimoramento / Residência",
+        "arquivo":"residencia"
+    },
+    {
+        "nome":"Docente",
+        "arquivo":"docente"
+    }
+]

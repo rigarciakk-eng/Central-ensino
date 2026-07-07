@@ -1,0 +1,40 @@
+{
+  "telefonia": [
+    {
+      "id": 1,
+      "pergunta": "O atendente se apresenta de forma clara e profissional?",
+      "sim": "Apresentou-se corretamente.",
+      "nao": "Não realizou a apresentação."
+    },
+    {
+      "id": 2,
+      "pergunta": "O atendente perguntou como pode ajudar o aluno?",
+      "sim": "Perguntou corretamente.",
+      "nao": "Não perguntou ou o aluno iniciou a demanda antes."
+    },
+    {
+      "id": 3,
+      "pergunta": "O atendente identificou corretamente o aluno?",
+      "sim": "Identificação correta.",
+      "nao": "Não realizou a identificação."
+    }
+  ],
+
+  "whatsapp": [
+    {
+      "id": 1,
+      "pergunta": "O atendente se apresenta de forma clara e profissional?",
+      "sim": "Apresentou-se corretamente.",
+      "nao": "Não realizou a apresentação."
+    }
+  ],
+
+  "salesforce": [
+    {
+      "id": 1,
+      "pergunta": "O operador realizou corretamente o registro do atendimento?",
+      "sim": "Registro correto.",
+      "nao": "Registro incorreto."
+    }
+  ]
+}

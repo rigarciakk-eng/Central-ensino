@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "categoria": "Registro do Atendimento",
+    "pergunta": "O operador realizou corretamente o registro do atendimento/caso?",
+    "criterio": "Validar se o operador realizou corretamente o aceite do caso, criação do atendimento, preenchimento das informações obrigatórias, nome do curso, canal de entrada e demais campos necessários na página principal do caso.",
+    "peso": 100,
+    "avaliacao": "SIM = Registro realizado corretamente.\n\nNÃO = Não aceitou o caso / Não criou o caso / Aceitou mas não finalizou o atendimento / Deixou informações em branco / Não teve clareza na descrição / Falta de informações obrigatórias / Não informou o nome do curso.\n\n🚨 REGRA ELIMINATÓRIA: Caso não tenha aceitado o caso, não tenha criado o caso ou tenha realizado atendimento sem registro, a nota final será 0 pontos."
+  },
+  {
+    "id": 2,
+    "categoria": "Categorização",
+    "pergunta": "O operador categorizou corretamente o caso no Salesforce?",
+    "criterio": "Validar se a categoria, motivo de atendimento e detalhamento selecionados correspondem corretamente à solicitação apresentada pelo aluno, lead, candidato, docente ou responsável.",
+    "peso": 10,
+    "avaliacao": "SIM = Categoria, motivo e detalhamento preenchidos corretamente conforme o fluxo.\n\nNÃO = Categoria incorreta / Motivo incorreto / Detalhamento incorreto ou incompatível com a solicitação / Utilizou categorização inadequada."
+  },
+  {
+    "id": 3,
+    "categoria": "Direcionamento",
+    "pergunta": "O operador direcionou corretamente o caso?",
+    "criterio": "Validar se o encaminhamento foi realizado para a fila, setor ou responsável correto, respeitando os fluxos definidos e a autonomia da operação.",
+    "peso": 10,
+    "avaliacao": "SIM = Direcionou corretamente conforme o fluxo estabelecido.\n\nNÃO = Direcionou para fila incorreta / Encaminhou ao Contact Center indevidamente / Encaminhou ao N2 sem necessidade / Abriu chamado indevido / Direcionou para setor inadequado."
+  },
+  {
+    "id": 4,
+    "categoria": "Registro do Atendimento",
+    "pergunta": "Os detalhes e fechamento do caso estão claros sobre a solicitação do lead/candidato/aluno/docente?",
+    "criterio": "Ao entrar no caso, deve estar claro qual foi a solicitação e qual processo foi realizado pelo operador. Em casos de acesso aos sistemas, deve ficar registrado se o acesso ocorreu ou não.",
+    "peso": 10,
+    "avaliacao": "SIM = Ficou claro o que foi realizado e o registro está detalhado.\n\nNÃO = Faltaram informações / Não ficou claro o que foi tratado ou realizado / Não é possível identificar se o acesso ocorreu / Não registrou o número da conversa / Direcionou ao N2 ou abriu chamado sem detalhar."
+  },
+  {
+    "id": 5,
+    "categoria": "Registro de Terceiros",
+    "pergunta": "Responsáveis, secretárias ou terceiros entraram em contato solicitando orientações ou informações. O operador realizou corretamente o registro?",
+    "criterio": "O registro deve ser realizado na conta do aluno e os dados do responsável devem ser incluídos no campo de informações de contato.",
+    "peso": 10,
+    "avaliacao": "SIM = Registro realizado na conta do aluno.\n\nNÃO = Registrou na conta do responsável / Não solicitou os dados necessários."
+  },
+  {
+    "id": 6,
+    "categoria": "Histórico",
+    "pergunta": "Aluno/Lead/Candidato fornece um protocolo. O operador analisou corretamente o histórico antes de seguir com a tratativa?",
+    "criterio": "Validar se o operador consultou o histórico do atendimento, compreendeu o contexto e identificou corretamente se possuía autonomia para seguir com a tratativa.",
+    "peso": 10,
+    "avaliacao": "SIM = Analisou corretamente o histórico e seguiu o fluxo adequado.\n\nNÃO = Não olhou o histórico / Olhou superficialmente / Não procurou entender o contexto / Direcionou incorretamente ao Contact Center / Abriu chamado indevido / Direcionou incorretamente ao N2."
+  },
+  {
+    "id": 7,
+    "categoria": "Atualização Cadastral",
+    "pergunta": "Aluno/Lead/Candidato formalizou alteração de e-mail ou telefone. O operador seguiu corretamente o fluxo de atualização?",
+    "criterio": "Validar se o operador enviou o link de atualização, realizou ou direcionou corretamente o ajuste conforme o produto (Cursos Formais, Informais, Canvas, Moodle, Strap, Lyceum, VTEX) e formalizou a solicitação via Salesforce.",
+    "peso": 10,
+    "avaliacao": "SIM = Enviou o link e seguiu corretamente o fluxo conforme produto.\n\nNÃO = Não enviou o link / Atualizou em sistema incorreto / Não formalizou a solicitação / Não realizou o direcionamento correto."
+  },
+  {
+    "id": 8,
+    "categoria": "Atualização Cadastral",
+    "pergunta": "Aluno/Lead/Candidato formalizou alteração de nome, data de nascimento ou demais dados. O operador seguiu corretamente o fluxo?",
+    "criterio": "Validar se o operador orientou corretamente o envio da documentação e realizou o direcionamento conforme o tipo de dado e o produto, formalizando a solicitação via Salesforce.",
+    "peso": 10,
+    "avaliacao": "SIM = Seguiu corretamente o fluxo conforme tipo de dado e produto.\n\nNÃO = Direcionamento incorreto / Não enviou link / Não formalizou atualização / Tratou fora do fluxo definido."
+  }
+]

@@ -1,0 +1,295 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+    "peso": 0,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Problemas na Inscrição",
+    "pergunta": "Lead/Candidato entra em contato formalizando problemas no processo de inscrição. O operador realizou os questionamentos necessários para identificar o cenário e orientar ou direcionar corretamente?",
+    "criterio": "Validar se o operador realizou perguntas para entender o problema antes da tratativa. Em casos relacionados a e-mail, orientar que não é permitido utilizar o mesmo e-mail para responsável e lead/candidato. Casos fora desse escopo podem ser direcionados ao N2 ETIM para continuidade da tratativa e orientação.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Dúvidas Sobre o Site",
+    "pergunta": "Lead/Candidato entra em contato com dúvidas sobre processos visualizados no site. O operador realizou os questionamentos necessários para entender a solicitação?",
+    "criterio": "Algumas informações podem ser orientadas com base no site. Caso a dúvida entre em temas mais técnicos ou específicos, direcionar ao Contact Center para continuidade da orientação e esclarecimento.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Número da Inscrição",
+    "pergunta": "Candidato entra em contato solicitando o número da inscrição. O operador realizou corretamente a consulta e orientação?",
+    "criterio": "É possível consultar via Lyceum → Aba Candidato (localizando pelo nome do candidato) ou seguir com direcionamento ao Contact Center.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Processos Complementares",
+    "pergunta": "Candidato aprovado recebe orientações de matrícula por e-mail e possui processos complementares. O operador realizou os questionamentos e direcionamentos corretos?",
+    "criterio": "Validar se o operador identificou corretamente que existem processos sem autonomia do suporte e, por isso, realizou os questionamentos necessários antes do direcionamento ao N2 ou Contact Center.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Compra - Processo Seletivo",
+    "titulo": "Acesso do Responsável",
+    "pergunta": "Pais ou responsáveis sem acesso ao Portal do Aluno. O operador realizou corretamente as validações de conta e habilitação de acesso?",
+    "criterio": "Validar no Lyceum → Resumo Acadêmico → Filiação e Relacionamentos. Verificar os campos Resp. Legal e Acesso Online. Caso não estejam habilitados, direcionar para a secretaria validar. Para verificar conta: copiar o nome completo do responsável e consultar no Azure. Se existir conta, validar em Dados Pessoais se o e-mail educacional está preenchido nos campos E-mail Box e Interno. Caso esteja preenchido, seguir com orientações de acesso e reset quando necessário. Se não estiver preenchido, incluir via Alterar e Incluir. Caso não exista conta no Azure, abrir chamado para criação.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+
+{
+  "id": 7,
+  "categoria": "Portal do Aluno",
+  "titulo": "Compreensão da Solicitação",
+  "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+  "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+  "peso": 0,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 8,
+  "categoria": "Portal do Aluno",
+  "titulo": "CPF Não Encontrado",
+  "pergunta": "Aluno alega que ao tentar acessar o Portal do Aluno apresenta a mensagem 'CPF não encontrado'. O operador realizou as validações corretas?",
+  "criterio": "Validar existência da conta no Azure. Para alunos antigos (2018, 2020 e 2021) normalmente será necessário abrir chamado para criação da conta. Para alunos recentes validar baixa financeira, disciplinas em Matrícula, prazo sistêmico de até 2 dias úteis após a baixa e confirmação da turma. Caso exista conta no Azure, validar e-mail cadastrado no Lyceum e corrigir quando necessário.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 9,
+  "categoria": "Portal do Aluno",
+  "titulo": "Usuário ou Senha Inválidos",
+  "pergunta": "Aluno informa que apresenta a mensagem 'Usuário ou Senha Inválidos'. O operador realizou corretamente as validações para o erro apresentado?",
+  "criterio": "Validar se realizou procedimento sistêmico via Lyceum, verificou possíveis bloqueios relacionados à senha e orientou acesso via guia anônima devido a cache e cookies antes de abrir chamado ou direcionar.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 10,
+  "categoria": "Portal do Aluno",
+  "titulo": "Solicitação de Serviços",
+  "pergunta": "Aluno solicita orientação para solicitar documentos ou serviços dentro do Portal do Aluno. O operador realizou corretamente as orientações?",
+  "criterio": "Validar se confirmou que o aluno possui acesso ao Portal do Aluno e orientou corretamente sobre solicitações disponíveis. Fluxo: Menu → Secretaria Virtual → Serviços → Nova Solicitação → Adicionar Serviços → Selecionar serviço → Avançar.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 11,
+  "categoria": "Portal do Aluno",
+  "titulo": "Fale com o ADM",
+  "pergunta": "Aluno informa que não consegue resetar senha devido à mensagem 'Fale com o ADM' ou não possui acesso ao e-mail educacional. O operador realizou as verificações corretas?",
+  "criterio": "Validar se a mensagem está relacionada ao primeiro acesso. Verificar no Azure se existe método de autenticação cadastrado. Testar senha padrão via guia anônima. Caso não exista autenticação cadastrada, realizar reset de senha e orientar o acesso.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 12,
+  "categoria": "Portal do Aluno",
+  "titulo": "Documentos de Conclusão",
+  "pergunta": "Aluno solicita documentos de conclusão e apresenta erro. O operador realizou corretamente as validações?",
+  "criterio": "Validar notas lançadas, encerramento de curso, prazo para média final, certificado digital e situação acadêmica. Caso esteja tudo correto e o erro persista, direcionar ao Contact Center.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 13,
+  "categoria": "Portal do Aluno",
+  "titulo": "E-mail Educacional",
+  "pergunta": "Aluno solicita orientação de acesso ao Portal do Aluno e questiona o e-mail educacional com números. O operador realizou corretamente as orientações?",
+  "criterio": "Validar que o número inicial corresponde ao código do aluno e impacta no acesso. O padrão esperado é utilizar o nome do aluno no usuário. Alterações no nome exibido devem ocorrer mediante abertura de chamado.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 14,
+  "categoria": "Portal do Aluno",
+  "titulo": "Authenticator",
+  "pergunta": "Aluno informa que perdeu ou trocou o celular ou que o Authenticator não funciona. O operador realizou corretamente as verificações?",
+  "criterio": "Validar troca, perda ou roubo do aparelho. Remover autenticação quando necessário, remover métodos cadastrados, orientar novo cadastro, inserir telefone e realizar reset de senha quando aplicável.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 15,
+  "categoria": "Portal do Aluno",
+  "titulo": "Visualização de Notas",
+  "pergunta": "Aluno informa que não consegue visualizar notas no Portal do Aluno. O operador realizou corretamente as validações?",
+  "criterio": "Validar situação acadêmica, histórico, boletim, notas e frequência. Caso necessário solicitar evidências e consultar o Lyceum antes da abertura de chamado.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 16,
+  "categoria": "Portal do Aluno",
+  "titulo": "Documento em Branco",
+  "pergunta": "Aluno informa que documento está em branco, não visualiza notas ou extrato. O operador realizou corretamente as validações?",
+  "criterio": "Validar se o aluno possui mais de uma matrícula. Orientar troca do curso ou perfil após login no site ou aplicativo para localizar as informações.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+
+{
+  "id": 17,
+  "categoria": "Canvas",
+  "titulo": "Compreensão da Solicitação",
+  "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+  "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+  "peso": 0,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 18,
+  "categoria": "Canvas",
+  "titulo": "Reset de Senha",
+  "pergunta": "Aluno ou Docente alega que não recebe e-mail para reset de senha. O operador realizou corretamente a tratativa?",
+  "criterio": "Validar se o operador realizou o reset diretamente no sistema, quando aplicável, e formalizou corretamente ao usuário como seguir com o acesso. A senha padrão utilizada no reset deve ser os 8 primeiros dígitos do CPF. Não deve ser utilizada nenhuma outra senha padrão.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 19,
+  "categoria": "Canvas",
+  "titulo": "Verifique Usuário ou Senha",
+  "pergunta": "Aluno informa que não consegue acesso ao Canvas e apresenta a mensagem 'Verifique usuário ou senha'. O operador realizou corretamente as validações?",
+  "criterio": "Validar existência da conta, confirmação da turma, matrícula efetivada, disciplinas matriculadas e fluxo correto entre Secretaria, chamado ou aguardar confirmação de turma conforme cenário identificado.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 20,
+  "categoria": "Canvas",
+  "titulo": "Disciplinas Não Aparecem",
+  "pergunta": "Aluno informa que disciplinas não aparecem, sumiram, estão duplicadas ou deseja removê-las. O operador realizou corretamente as verificações?",
+  "criterio": "Validar o que consta no Canvas e comparar com o Lyceum em Matrículas. Em caso de divergência solicitar evidências e abrir chamado para inclusão, correção ou remoção da disciplina quando necessário.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 21,
+  "categoria": "Canvas",
+  "titulo": "Provas e Conteúdos",
+  "pergunta": "Aluno informa que não consegue visualizar prova, atividade ou conteúdo. O operador realizou corretamente as validações?",
+  "criterio": "Validar via acesso ADM utilizando as informações e evidências enviadas pelo aluno. Verificar bloqueios de disciplina, conteúdo pendente ou cronograma de liberação. Direcionar para Contact ou Apoio ao Estudante quando aplicável.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 22,
+  "categoria": "Canvas",
+  "titulo": "Instabilidade",
+  "pergunta": "Aluno informa instabilidade no Canvas, como tela subindo e descendo ou comportamento estranho. O operador realizou corretamente as verificações?",
+  "criterio": "Orientar troca de navegador, solicitar evidência em vídeo, validar internamente via ADM e abrir chamado caso o problema persista após as validações.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 23,
+  "categoria": "Canvas",
+  "titulo": "Disciplinas Encerradas",
+  "pergunta": "Aluno solicita acesso às disciplinas de curso encerrado. O operador realizou corretamente as orientações?",
+  "criterio": "Orientar acesso pelo site em Cursos → Todos os Cursos → Matrículas Passadas ou pelo aplicativo alterando para o layout antigo. Validar que disciplinas concluídas deixam de aparecer por padrão e não podem ser favoritadas.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+
+{
+  "id": 24,
+  "categoria": "AD Azure",
+  "titulo": "Compreensão da Solicitação",
+  "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+  "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+  "peso": 0,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 25,
+  "categoria": "AD Azure",
+  "titulo": "Acesso ao Login",
+  "pergunta": "Aluno informa que não consegue logar. O operador realizou os questionamentos necessários e orientou corretamente?",
+  "criterio": "Validar se o operador confirmou que o acesso é realizado utilizando e-mail educacional e senha do Portal do Aluno. Confirmar se realizou questionamentos básicos de acesso antes de qualquer direcionamento ou abertura de chamado.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 26,
+  "categoria": "AD Azure",
+  "titulo": "Licença Office",
+  "pergunta": "Aluno informa que não consegue acesso ao Office. O operador validou corretamente a licença educacional e realizou as orientações?",
+  "criterio": "Validar se consultou no Azure o tipo de licença vinculada ao aluno (A1 ou A3). Confirmar se a licença corresponde ao status acadêmico no Lyceum. Microsoft A3 for Student para alunos matriculados ou trancados. Microsoft A1 for Student para alunos concluídos. Sem licença para alunos cancelados. Após validação, orientar o tipo de acesso disponível.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 27,
+  "categoria": "AD Azure",
+  "titulo": "UpToDate e Aplicativos da Biblioteca",
+  "pergunta": "Aluno entra em contato informando que não consegue acesso ao UpToDate ou outro aplicativo disponível dentro da biblioteca. O operador realizou corretamente as verificações e orientações?",
+  "criterio": "Validar se o acesso solicitado corresponde a sistemas internos disponibilizados pela Biblioteca. Para aplicativos internos vinculados à biblioteca não prestamos suporte técnico direto. Orientar contato diretamente com a Biblioteca utilizando os canais oficiais disponíveis. Não realizar transferência de atendimento.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 28,
+  "categoria": "AD Azure",
+  "titulo": "Acesso à Biblioteca",
+  "pergunta": "Aluno informa que não consegue acesso à Biblioteca (bloqueio). O operador realizou corretamente as validações antes da tratativa?",
+  "criterio": "Solicitar evidência do erro apresentado. Validar se o aluno está utilizando o e-mail correto. Verificar situação acadêmica e licença educacional. Caso necessário, seguir com abertura de chamado. Se identificar erro no e-mail informado, orientar correção do acesso.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 29,
+  "categoria": "AD Azure",
+  "titulo": "Instalação do Office",
+  "pergunta": "Aluno solicita orientações para instalar o Office. O operador realizou corretamente as verificações e orientações?",
+  "criterio": "Validar inicialmente se o aluno possui licença elegível. Orientar acesso pelo Portal do Aluno através do menu lateral do Office ou pelo Canvas acessando a opção Office 365 dentro da disciplina para ativação e instalação.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+
+{
+  "id": 30,
+  "categoria": "AD Einstein",
+  "titulo": "Compreensão da Solicitação",
+  "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+  "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+  "peso": 0,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 31,
+  "categoria": "AD Einstein",
+  "titulo": "Acesso às Máquinas",
+  "pergunta": "Aluno informa que não consegue acesso às máquinas. O operador realizou corretamente as verificações antes da tratativa?",
+  "criterio": "Validar se o operador consultou o AD Einstein via CMD utilizando o comando net user CPF /Domain. A consulta permite validar existência da conta, conta ativa, bloqueada ou vencida, senha vencida e data/hora da última alteração. Em caso de senha vencida orientar alteração via portalaluno.einstein.br/alterar-senha ou esqueciminhasenha.einstein.br. Solicitar evidências antes do direcionamento. Caso permaneça bloqueada ou seja identificado bloqueio definitivo, abrir chamado via Clique Einstein na fila Admitidos Faculdade.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 32,
+  "categoria": "AD Einstein",
+  "titulo": "Conta Inexistente",
+  "pergunta": "Aluno informa que não consegue acesso às máquinas (computador, notebook ou tablet) devido à mensagem de que não possui conta. O operador realizou corretamente as validações e abertura de chamado?",
+  "criterio": "Validar existência da conta no AD Einstein através do comando net user CPF /Domain. Caso a conta não exista ou exista bloqueio que impeça o acesso, abrir chamado via Clique Einstein na fila Admitidos Faculdade para validação ou criação da conta.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+}
+]

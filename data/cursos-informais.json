@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Cursos Informais",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+    "peso": 0,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Cursos Informais",
+    "titulo": "Recebimento de Acesso",
+    "pergunta": "Aluno informa que não recebeu nada do curso para acesso. O operador validou corretamente o tipo de curso ou produto antes de orientar o aluno ou lead?",
+    "criterio": "Validar se o operador consultou na VTEX se a compra foi realizada e identificou corretamente o tipo de curso: EAD, Autoinstrucional, Presencial, Semi-Presencial, Ao Vivo, CSR, Eventos ou Academia Digital.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Cursos Informais",
+    "titulo": "Problemas na Compra",
+    "pergunta": "Lead não consegue concluir a compra devido a problemas no site. O operador orientou corretamente o acesso via guia anônima em problemas de compra, acesso ou link incorreto?",
+    "criterio": "Validar se o operador orientou a tentativa de acesso ou compra via guia anônima, realizou orientação para troca de navegador quando necessário e solicitou evidências antes de qualquer direcionamento para N2.",
+    "peso": 15,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Cursos Informais",
+    "titulo": "Dúvidas no Processo de Compra",
+    "pergunta": "Lead com dúvidas sobre processos no ato da compra, dentro ou fora do escopo. O operador realizou o direcionamento correto?",
+    "criterio": "Validar se direcionou corretamente para Contact Center, Financeiro Geral ou N2, conforme a necessidade identificada.",
+    "peso": 15,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Cursos Informais",
+    "titulo": "Acesso à Plataforma",
+    "pergunta": "Aluno formaliza que não consegue acesso à plataforma. O operador verificou se a conta foi criada no sistema que ministra o curso?",
+    "criterio": "Autoinstrucional deve refletir quase imediatamente no Canvas após confirmação da compra. Demais cursos podem ter acesso liberado apenas na data de início. Validar também confirmação de turma quando aplicável.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Cursos Informais",
+    "titulo": "Recuperação de Senha",
+    "pergunta": "Aluno informa que não consegue acesso e não recebe e-mail de recuperação de senha. O operador realizou corretamente a tratativa?",
+    "criterio": "Validar utilização da autonomia para redefinição de senha nas plataformas Moodle e Canvas. Academia Digital não possui autonomia para troca de senha pela operação.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Cursos Informais",
+    "titulo": "Situações Fora do Escopo",
+    "pergunta": "Lead, candidato ou aluno entra em contato com dúvidas sobre curso, processos ou situações fora do escopo. O operador realizou o direcionamento correto?",
+    "criterio": "Validar situações como material indisponível, prova encerrada, cancelamento do curso, nova tentativa de prova, notas indisponíveis, reprovação ou curso iniciado sem conta criada.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 8,
+    "categoria": "Cursos Informais",
+    "titulo": "Certificado",
+    "pergunta": "Aluno informa que não consegue acessar o certificado. O operador realizou corretamente as validações?",
+    "criterio": "Canvas: validar aprovação na área de notas. Moodle: validar através de perfil espelho. Considerar critérios mínimos de aprovação e frequência. Direcionar corretamente conforme o tipo de curso.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 9,
+    "categoria": "Cursos Informais",
+    "titulo": "Correção de Cadastro",
+    "pergunta": "Aluno solicita correção de nome ou e-mail para acesso ou emissão do certificado. O operador seguiu corretamente o fluxo?",
+    "criterio": "Validar envio do link de atualização. Correção de nome deve seguir para N2. Alteração de e-mail pode ser realizada pela operação quando aplicável.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 10,
+    "categoria": "Cursos Informais",
+    "titulo": "E-book",
+    "pergunta": "Aluno informa que não recebeu o e-book e deseja entender o motivo. O operador realizou corretamente as validações?",
+    "criterio": "Validar prazo de envio, data da compra, e-mail cadastrado e necessidade de direcionamento para Contact Center ou N2 CSR.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  }
+]

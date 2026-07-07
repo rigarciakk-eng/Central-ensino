@@ -1,0 +1,201 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Docente",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+    "peso": 0,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Docente",
+    "titulo": "Identificação do Canvas",
+    "pergunta": "O operador identificou corretamente que a solicitação do docente estava relacionada ao Canvas antes de iniciar a tratativa?",
+    "criterio": "Validar se o operador realizou os questionamentos necessários para identificar corretamente se a solicitação estava relacionada ao Canvas e se fazia parte do escopo de atuação.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Docente",
+    "titulo": "Configurações Básicas",
+    "pergunta": "O operador realizou corretamente as orientações básicas de configuração do Canvas para o docente?",
+    "criterio": "Validar orientações sobre foto de perfil, câmera, idioma, fuso horário, e-mail principal, troca de senha e localização de cursos e disciplinas.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Docente",
+    "titulo": "Criação de Conteúdo",
+    "pergunta": "O operador orientou corretamente o docente sobre criação e configuração de conteúdos ou atividades no Canvas?",
+    "criterio": "Validar orientações sobre tarefas, conteúdos, visibilidade, anexos, PDFs, fóruns, testes, quizzes, vídeos, links e configuração de aulas.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Docente",
+    "titulo": "Notas e Relatórios",
+    "pergunta": "O operador orientou corretamente o docente sobre notas, relatórios e análises dentro do Canvas?",
+    "criterio": "Validar orientações sobre lançamento de notas, relatórios, análises, conteúdos de testes e acompanhamento de atividades.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Docente",
+    "titulo": "Fora do Escopo",
+    "pergunta": "O operador identificou corretamente solicitações fora do escopo do Canvas docente?",
+    "criterio": "Demandas pedagógicas, acadêmicas, regras institucionais ou configurações avançadas devem ser direcionadas ao responsável adequado.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Docente",
+    "titulo": "Controle de Frequência",
+    "pergunta": "Coordenador entra em contato com dúvidas sobre Controle de Frequência. O operador realizou corretamente as orientações dentro do escopo?",
+    "criterio": "Validar orientações sobre pendências, aprovações, reprovações, localização de registros e diferenças entre Canvas, SGD e Lyceum.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 8,
+    "categoria": "Docente",
+    "titulo": "Identificação da Necessidade",
+    "pergunta": "O coordenador ou docente entrou em contato com dúvidas ou dificuldades no Canvas. O operador realizou os questionamentos necessários para identificar corretamente a solicitação?",
+    "criterio": "Validar se identificou corretamente perfil, acesso, configuração, conteúdo, publicação, notas, fóruns, provas, frequência ou outros recursos antes de orientar.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 9,
+    "categoria": "Docente",
+    "titulo": "Foto de Perfil",
+    "pergunta": "Coordenador ou docente deseja alterar foto de perfil no Canvas. O operador orientou corretamente?",
+    "criterio": "O SD não realiza alteração de foto. Deve orientar o processo dentro da plataforma e direcionar para Operação EaD quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 10,
+    "categoria": "Docente",
+    "titulo": "Alteração de E-mail",
+    "pergunta": "Coordenador ou docente solicita alteração de e-mail no Canvas. O operador realizou corretamente o processo?",
+    "criterio": "É obrigatório solicitar documento com foto para validação antes da alteração. Seguir fluxo da Operação EaD.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 11,
+    "categoria": "Docente",
+    "titulo": "Reset de Senha",
+    "pergunta": "Coordenador ou docente não consegue alterar senha. O operador realizou corretamente a tratativa?",
+    "criterio": "Realizar reset utilizando os 8 primeiros dígitos do CPF e formalizar a senha ao docente por e-mail.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 12,
+    "categoria": "Docente",
+    "titulo": "Configurações de Perfil",
+    "pergunta": "Coordenador ou docente não consegue localizar cursos, ajustar idioma, fuso horário, foto ou e-mail principal. O operador orientou corretamente?",
+    "criterio": "Orientar configurações básicas de perfil, localização de cursos e definição de e-mail principal.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 13,
+    "categoria": "Docente",
+    "titulo": "Módulos e Atividades",
+    "pergunta": "Coordenador ou docente não consegue criar módulo, tarefa, fórum, atividade, teste ou conteúdo no Canvas. O operador realizou corretamente a tratativa?",
+    "criterio": "O SD não cria conteúdos. Deve orientar o processo e direcionar corretamente conforme a subfamília do curso quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 14,
+    "categoria": "Docente",
+    "titulo": "Publicação de Conteúdo",
+    "pergunta": "Coordenador ou docente não consegue publicar conteúdo, prova, fórum ou teste. O operador realizou corretamente as verificações?",
+    "criterio": "Validar se o conteúdo está publicado ou com ícone cinza e orientar a publicação antes de qualquer direcionamento.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 15,
+    "categoria": "Docente",
+    "titulo": "Turma sem Acesso",
+    "pergunta": "Turma inteira está sem acesso ao material ou aula. O operador realizou corretamente as validações?",
+    "criterio": "Verificar se o conteúdo está publicado no Canvas e solicitar evidências antes do direcionamento.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 16,
+    "categoria": "Docente",
+    "titulo": "Upload de Arquivos",
+    "pergunta": "Coordenador ou docente não consegue subir vídeo, inserir PDF, anexos ou links do YouTube. O operador realizou corretamente as orientações?",
+    "criterio": "Orientar o processo dentro do Canvas e direcionar corretamente conforme a subfamília do curso quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 17,
+    "categoria": "Docente",
+    "titulo": "Configuração de Notas",
+    "pergunta": "Coordenador ou docente não consegue configurar notas, pesos ou cálculo de média. O operador realizou corretamente a tratativa?",
+    "criterio": "Orientar o uso das funcionalidades do Canvas e direcionar conforme a subfamília quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 18,
+    "categoria": "Docente",
+    "titulo": "Avaliação de Estágio",
+    "pergunta": "Coordenador ou docente não consegue avaliar estágio ou disciplina. O operador realizou corretamente as validações?",
+    "criterio": "Orientar o processo, solicitar evidências e direcionar conforme a subfamília do curso quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 19,
+    "categoria": "Docente",
+    "titulo": "Relatórios e Tarefas",
+    "pergunta": "Coordenador ou docente solicita orientações sobre relatórios, notas, tarefas pontuadas ou testes. O operador orientou corretamente?",
+    "criterio": "O operador possui autonomia apenas para orientar o uso das funcionalidades dentro do Canvas.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 20,
+    "categoria": "Docente",
+    "titulo": "Link de Aula",
+    "pergunta": "Coordenador ou docente solicita link da aula ou apoio referente às aulas online. O operador realizou corretamente as orientações?",
+    "criterio": "Orientar a localização e acesso ao link da aula dentro do Canvas e direcionar corretamente quando necessário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 21,
+    "categoria": "Docente",
+    "titulo": "Controle de Frequência - Orientações",
+    "pergunta": "Coordenador ou docente entra em contato sobre Controle de Frequência. O operador realizou corretamente as orientações?",
+    "criterio": "Orientar pendências, aprovações, reprovações e localização de registros. Demandas relacionadas ao SGD ou Lyceum devem ser direcionadas ao N2 responsável.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 22,
+    "categoria": "Docente",
+    "titulo": "Controle de Frequência - Erros",
+    "pergunta": "Coordenador ou docente informa erro no Controle de Frequência. O operador realizou corretamente o direcionamento?",
+    "criterio": "Direcionar corretamente conforme a subfamília do curso responsável pela tratativa.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  }
+]

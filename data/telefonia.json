@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "categoria": "Abertura do Atendimento",
+    "titulo": "Apresentação",
+    "pergunta": "O atendente se apresenta de forma clara e profissional?",
+    "criterio": "O colaborador deve iniciar o atendimento utilizando o padrão: 'Bem-vindo ao Suporte Digital XXXX, me chamo XXXX.'",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Abertura do Atendimento",
+    "titulo": "Oferta de Ajuda",
+    "pergunta": "O atendente perguntou como pode ajudar o aluno?",
+    "criterio": "Caso o aluno informe espontaneamente sua necessidade no início da ligação, não é obrigatório realizar essa pergunta.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Identificação",
+    "titulo": "Identificação do Aluno",
+    "pergunta": "O atendente identificou corretamente o aluno?",
+    "criterio": "Questionar com quem está falando para garantir que o atendimento seja direcionado à pessoa correta.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Identificação",
+    "titulo": "Nome do Aluno",
+    "pergunta": "O atendente se dirigiu ao aluno utilizando o nome correto ou aquele que ele preferiu?",
+    "criterio": "Monitorar se o colaborador utilizou corretamente o nome informado pelo aluno durante todo o atendimento.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Escuta Ativa e Compreensão",
+    "titulo": "Entendimento da Solicitação",
+    "pergunta": "O atendente conseguiu entender a solicitação do aluno?",
+    "criterio": "Verificar se a resposta apresentada pelo colaborador corresponde corretamente à solicitação realizada pelo aluno.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Escuta Ativa e Compreensão",
+    "titulo": "Escuta Ativa",
+    "pergunta": "O atendente ouviu atentamente o aluno e conduziu o atendimento com clareza, objetividade e segurança nas informações?",
+    "criterio": "Avaliar se o colaborador conduziu o atendimento com foco, objetividade, segurança nas informações, escuta ativa e entendimento da necessidade apresentada.",
+    "peso": 100,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Tom de Voz",
+    "pergunta": "O tom de voz do atendente foi amigável e empático durante a conversa?",
+    "criterio": "Avaliar se o colaborador manteve um tom acolhedor, educado e respeitoso, evitando interrupções e respostas ríspidas. Em situações difíceis deve manter postura firme, porém profissional.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 8,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Cortesia",
+    "pergunta": "O atendente utilizou expressões de cortesia, como 'obrigado', 'por favor', 'senhor' e 'senhora', de maneira adequada e respeitosa?",
+    "criterio": "Utilizar expressões de cortesia durante o atendimento sempre que adequado. Exemplos: 'Obrigado por aguardar', 'Por favor, tente novamente', 'Desculpe pela demora'.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 9,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Respeito",
+    "pergunta": "O atendente manteve respeito e educação, mesmo em situações desafiadoras ou em atendimentos disruptivos?",
+    "criterio": "Avaliar se manteve postura respeitosa, educada e profissional durante todo o atendimento, inclusive em situações de conflito.",
+    "peso": 100,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 10,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Linguagem",
+    "pergunta": "O atendente utilizou linguagem correta, sem erros de português, gírias ou vícios de linguagem?",
+    "criterio": "Avaliar correção gramatical, clareza, objetividade, ausência de gírias, vícios de linguagem, excesso de repetição e uso de gerúndio (ex.: 'vou estar verificando'). A comunicação deve ser profissional e respeitosa.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 11,
+    "categoria": "Resolução da Solicitação",
+    "titulo": "Resolução",
+    "pergunta": "O atendente conseguiu fornecer uma solução clara e eficaz para a solicitação ou problema do aluno?",
+    "criterio": "Avaliar se o colaborador apresentou a melhor solução possível, tentou todas as alternativas disponíveis e realizou os acionamentos necessários quando aplicável.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 12,
+    "categoria": "Encerramento do Atendimento",
+    "titulo": "Mais alguma dúvida",
+    "pergunta": "O atendente perguntou se o aluno tinha mais alguma dúvida ou questão antes de finalizar a ligação?",
+    "criterio": "Também são aceitas frases como: 'Posso ajudar em algo mais?', 'Há mais alguma dúvida em que eu possa auxiliar?' ou 'Posso te ajudar com mais alguma informação?'.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 13,
+    "categoria": "Encerramento do Atendimento",
+    "titulo": "Finalização",
+    "pergunta": "O atendente finalizou a ligação de maneira cordial e profissional?",
+    "criterio": "O colaborador deve finalizar utilizando o padrão: 'Suporte Digital agradece o seu contato. Estamos à disposição.'",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  }
+]

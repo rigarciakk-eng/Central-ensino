@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Academia Digital",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+    "peso": 0,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Academia Digital",
+    "titulo": "Recuperação de Senha",
+    "pergunta": "Aluno entra em contato informando que não recebe e-mail com o link para alterar a senha. O operador validou corretamente o e-mail cadastrado antes de orientar recuperação de senha?",
+    "criterio": "No fluxo Esqueci Minha Senha, a plataforma pode apresentar mensagem de envio mesmo sem existir e-mail válido. O operador deve localizar o cadastro via Strap e validar se o e-mail cadastrado corresponde ao e-mail que o usuário possui acesso. Caso não corresponda, realizar a atualização necessária.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Academia Digital",
+    "titulo": "Identificação do Produto",
+    "pergunta": "Aluno informa que não se recorda do curso que realizou e deseja acessar novamente. O operador identificou corretamente que o atendimento era referente à Academia Digital antes de iniciar a tratativa?",
+    "criterio": "Validar se o operador confirmou que o produto era Academia Digital antes de orientar qualquer procedimento. Academia Digital possui fluxo próprio e não segue o mesmo comportamento dos demais cursos informais.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Academia Digital",
+    "titulo": "Validação de Cadastro",
+    "pergunta": "O operador realizou corretamente a busca e validação do cadastro na plataforma da Academia Digital?",
+    "criterio": "Validar se o operador realizou consulta do cadastro via Strap para confirmar existência da conta e conferir os dados disponíveis antes de qualquer direcionamento.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Academia Digital",
+    "titulo": "Atualização de E-mail",
+    "pergunta": "Aluno solicita correção do e-mail. O operador realizou corretamente a atualização cadastral na Academia Digital?",
+    "criterio": "Via Strap existe autonomia para alteração de e-mail e telefone. Alterações de demais dados cadastrais devem ser direcionadas ao N2.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Academia Digital",
+    "titulo": "Solicitações Fora do Escopo",
+    "pergunta": "Aluno deseja alterar nome ou solicita informações adicionais. O operador identificou corretamente quando deveria direcionar o caso?",
+    "criterio": "Para Academia Digital a operação atua em consulta de cadastro, troca de e-mail, troca de telefone e orientações de acesso. Demais dúvidas ou problemas críticos devem ser direcionados para Contact Center ou N2 conforme o cenário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  }
+]

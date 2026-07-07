@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "categoria": "Abertura do Atendimento",
+    "titulo": "Apresentação",
+    "pergunta": "O atendente se apresenta de forma clara e profissional?",
+    "criterio": "Olá! Sou XXXXX - Suporte Digital e vou dar continuidade ao seu atendimento.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Identificação",
+    "titulo": "Identificação",
+    "pergunta": "O atendente se dirigiu ao aluno utilizando o nome correto ou aquele que ele preferiu?",
+    "criterio": "Monitorar se o colaborador trocou o nome do paciente por outro. Caso tenha utilizado outro nome, pontuar.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Escuta Ativa e Compreensão",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O atendente conseguiu entender a solicitação do aluno?",
+    "criterio": "Verificar se a resposta do colaborador condiz com a pergunta do paciente.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Escuta Ativa e Compreensão",
+    "titulo": "Escuta Ativa",
+    "pergunta": "O atendente ouviu atentamente o aluno e conduziu o atendimento com clareza, objetividade e segurança nas informações?",
+    "criterio": "Avaliar se o atendente conduziu o atendimento com foco e objetividade, fornecendo informações claras, seguras e coerentes, além de demonstrar escuta ativa e entendimento da necessidade do cliente.",
+    "peso": 100,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Linguagem",
+    "pergunta": "O atendente utilizou linguagem correta, sem erros de português, gírias ou vícios de linguagem?",
+    "criterio": "Avaliar correção gramatical, clareza, objetividade, ausência de gírias, vícios de linguagem, excesso de repetições e uso de gerúndio (ex.: 'vou estar verificando'). A comunicação deve ser respeitosa e profissional.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Cortesia",
+    "pergunta": "O atendente utilizou expressões de cortesia, como 'obrigado', 'por favor', 'senhor' e 'senhora', de maneira adequada e respeitosa?",
+    "criterio": "É importante manter boas práticas durante todo o atendimento. Utilizar formalidade adequada ao contexto, como 'por favor', 'desculpe a demora' e outras expressões de cordialidade.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Comunicação e Postura Profissional",
+    "titulo": "Respeito",
+    "pergunta": "O atendente manteve respeito e educação, mesmo em situações desafiadoras ou em atendimentos disruptivos?",
+    "criterio": "Avaliar se o atendente manteve postura respeitosa, educada e profissional, demonstrando controle emocional e equilíbrio mesmo em situações desafiadoras.",
+    "peso": 100,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 8,
+    "categoria": "Resolução da Solicitação",
+    "titulo": "Solução",
+    "pergunta": "O atendente conseguiu fornecer uma solução clara e eficaz para a solicitação ou problema do aluno?",
+    "criterio": "Identificar se o colaborador apresentou solução adequada e buscou todas as alternativas possíveis antes de encerrar o atendimento. Em casos de documentação ou boleto, acionar o Contact Center. Quando necessário, solicitar prioridade ao responsável.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 9,
+    "categoria": "Encerramento do Atendimento",
+    "titulo": "Mais alguma dúvida",
+    "pergunta": "O atendente perguntou se o aluno tinha mais alguma dúvida ou questão antes de finalizar o chat?",
+    "criterio": "Também são aceitas frases como 'Posso ajudar em algo mais?', 'Há mais alguma dúvida em que eu possa auxiliar?' ou 'Posso te ajudar com mais alguma informação?'. Caso o aluno seja transferido, essa pergunta não é obrigatória.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 10,
+    "categoria": "Encerramento do Atendimento",
+    "titulo": "Finalização",
+    "pergunta": "O atendente finalizou o atendimento de maneira cordial e profissional?",
+    "criterio": "O colaborador deve finalizar utilizando o padrão: 'Suporte Digital agradece o seu contato. Foi um prazer falar com você. Estamos à disposição.'",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 11,
+    "categoria": "Encerramento do Atendimento",
+    "titulo": "Tempo de Finalização",
+    "pergunta": "O atendente aguardou 1 hora para a finalização do atendimento?",
+    "criterio": "O atendente deve aguardar 1 hora antes de finalizar o chat. Exceções: aluno não responde ou finaliza agradecendo.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  }
+]

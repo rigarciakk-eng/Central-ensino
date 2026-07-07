@@ -1,0 +1,138 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Einstein Prepara",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade do usuário, o contexto da solicitação e o processo envolvido antes de iniciar orientações ou direcionamentos.",
+    "peso": 15,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Einstein Prepara",
+    "titulo": "Público-Alvo e Funcionamento",
+    "pergunta": "Lead deseja informações sobre o público-alvo ou funcionamento do Einstein Prepara. O operador orientou corretamente?",
+    "criterio": "Validar se informou corretamente que o produto é voltado principalmente para preparação para provas de Residência Médica, explicou a metodologia, vigência e funcionamento do curso.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Einstein Prepara",
+    "titulo": "Planos e Vigência",
+    "pergunta": "Lead possui dúvidas sobre planos, duração do acesso ou funcionamento do curso. O operador orientou corretamente?",
+    "criterio": "Validar se informou corretamente os planos disponíveis, período de acesso, cronograma e diferenças entre os pacotes.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Einstein Prepara",
+    "titulo": "Descontos e Parcerias",
+    "pergunta": "Lead deseja informações sobre descontos, bolsas, benefícios ou parcerias. O operador realizou corretamente a orientação?",
+    "criterio": "Validar se identificou corretamente elegibilidade, parcerias, descontos vigentes e regras aplicáveis ao interessado.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Einstein Prepara",
+    "titulo": "Atendimento de Parceiros",
+    "pergunta": "Lead ou aluno vinculado a parceria solicita orientações. O operador realizou corretamente a tratativa?",
+    "criterio": "Validar se identificou corretamente a parceria e realizou o direcionamento previsto para o caso.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Einstein Prepara",
+    "titulo": "Programa Embaixadores",
+    "pergunta": "Lead manifesta interesse em participar do Programa de Embaixadores. O operador realizou corretamente o direcionamento?",
+    "criterio": "Validar se coletou as informações necessárias e encaminhou corretamente para os responsáveis pelo programa.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Einstein Prepara",
+    "titulo": "Problemas na Compra",
+    "pergunta": "Lead informa problemas durante a inscrição ou compra. O operador realizou corretamente as validações?",
+    "criterio": "Validar compra na VTEX, status do pedido, e-mail utilizado, produto adquirido e possíveis regras de desconto ou parceria.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 8,
+    "categoria": "Einstein Prepara",
+    "titulo": "Acesso à Plataforma",
+    "pergunta": "Usuário informa que não consegue acessar a plataforma. O operador realizou corretamente as validações?",
+    "criterio": "Validar existência da conta, e-mail cadastrado, liberação do acesso e situação da matrícula antes de qualquer direcionamento.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 9,
+    "categoria": "Einstein Prepara",
+    "titulo": "Utilização da Plataforma",
+    "pergunta": "Usuário solicita auxílio sobre a utilização da plataforma. O operador realizou corretamente a orientação?",
+    "criterio": "Validar se orientou corretamente sobre cronograma, trilhas, questões, simulados, estudos de caso, mentorias, videoaulas e demais recursos disponíveis.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 10,
+    "categoria": "Einstein Prepara",
+    "titulo": "Contrato",
+    "pergunta": "Usuário relata problemas relacionados ao contrato. O operador realizou corretamente a tratativa?",
+    "criterio": "Validar se orientou corretamente sobre assinatura, acesso ao contrato ou direcionamento ao N2 quando necessário.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 11,
+    "categoria": "Einstein Prepara",
+    "titulo": "Dados Cadastrais",
+    "pergunta": "Usuário solicita correção de dados cadastrais. O operador seguiu corretamente o fluxo?",
+    "criterio": "Validar se seguiu corretamente o processo definido para atualização cadastral e formalização da solicitação.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 12,
+    "categoria": "Einstein Prepara",
+    "titulo": "Alteração de Plano",
+    "pergunta": "Usuário solicita alteração do plano contratado ou condições de pagamento. O operador realizou corretamente o direcionamento?",
+    "criterio": "Validar se identificou corretamente a solicitação e encaminhou para a área responsável.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 13,
+    "categoria": "Einstein Prepara",
+    "titulo": "Cancelamento",
+    "pergunta": "Usuário manifesta interesse em cancelamento. O operador realizou corretamente as validações antes do direcionamento?",
+    "criterio": "Validar se identificou o motivo da solicitação, verificou possíveis dúvidas de utilização da plataforma e seguiu o fluxo previsto para cancelamento via formulário.",
+    "peso": 10,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 14,
+    "categoria": "Einstein Prepara",
+    "titulo": "Diferenciais do Produto",
+    "pergunta": "O operador apresentou corretamente os diferenciais do Einstein Prepara quando oportuno?",
+    "criterio": "Validar se mencionou recursos relevantes conforme o contexto: banco de questões, simulados, cronograma, revisões, mentorias, especialistas Einstein e demais diferenciais do produto.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 15,
+    "categoria": "Einstein Prepara",
+    "titulo": "Valorização do Produto",
+    "pergunta": "O operador aproveitou a oportunidade para valorizar o Einstein Prepara durante a interação?",
+    "criterio": "Validar se reforçou benefícios do produto de forma adequada e contextualizada durante o atendimento.",
+    "peso": 5,
+    "avaliacao": "SIM/NÃO"
+  }
+]

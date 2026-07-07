@@ -1,0 +1,139 @@
+
+[
+  {
+    "id": 1,
+    "categoria": "Canvas",
+    "titulo": "Compreensão da Solicitação",
+    "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+    "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+    "peso": 0,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 2,
+    "categoria": "Canvas",
+    "titulo": "Reset de Senha",
+    "pergunta": "Aluno/Docente alega que não recebe e-mail para reset de senha. O operador realizou corretamente a tratativa?",
+    "criterio": "Validar se o operador realizou o reset diretamente no sistema, quando aplicável, e formalizou corretamente ao usuário como seguir com o acesso. A senha padrão utilizada no reset deve ser os 8 primeiros dígitos do CPF. Não deve ser utilizada nenhuma outra senha padrão.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 3,
+    "categoria": "Canvas",
+    "titulo": "Verifique Usuário ou Senha",
+    "pergunta": "Aluno informa que não consegue acesso ao Canvas e apresenta a mensagem 'Verifique usuário ou senha'. O operador realizou corretamente as validações?",
+    "criterio": "Validar existência da conta, confirmação da turma, matrícula efetivada e disciplinas cadastradas em Resumo Acadêmico → Matrículas. Identificar corretamente quando abrir chamado, direcionar para Secretaria ou aguardar confirmação da turma.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 4,
+    "categoria": "Canvas",
+    "titulo": "Disciplinas Não Aparecem",
+    "pergunta": "Aluno informa que disciplinas não aparecem, sumiram, estão duplicadas ou deseja removê-las. O operador realizou corretamente as verificações?",
+    "criterio": "Validar o que consta no Canvas e comparar com o Lyceum → Matrículas. Em caso de dúvida solicitar evidências. Em divergências, abrir chamado para inclusão, correção ou remoção da disciplina conforme o cenário.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 5,
+    "categoria": "Canvas",
+    "titulo": "Provas e Conteúdos",
+    "pergunta": "Aluno informa que não consegue visualizar prova, atividade ou conteúdo. O operador realizou corretamente as validações?",
+    "criterio": "Validar via acesso ADM utilizando as informações e evidências enviadas pelo aluno. Verificar bloqueios de disciplina, conteúdo pendente e cronograma de liberação antes de direcionar para Contact ou Apoio ao Estudante.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 6,
+    "categoria": "Canvas",
+    "titulo": "Instabilidade",
+    "pergunta": "Aluno informa instabilidade no Canvas (ex.: tela subindo e descendo, comportamento estranho). O operador realizou corretamente as verificações?",
+    "criterio": "Orientar troca de navegador, solicitar evidência em vídeo, validar internamente via ADM e abrir chamado caso o problema persista após as validações.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  {
+    "id": 7,
+    "categoria": "Canvas",
+    "titulo": "Disciplinas Encerradas",
+    "pergunta": "Aluno solicita acesso às disciplinas de curso encerrado. O operador realizou corretamente as orientações?",
+    "criterio": "Orientar acesso pelo site em Cursos → Todos os Cursos → Matrículas Passadas ou pelo aplicativo alterando para o layout antigo. Disciplinas concluídas deixam de aparecer por padrão e não podem ser favoritadas.",
+    "peso": 20,
+    "avaliacao": "SIM/NÃO"
+  },
+  
+{
+  "id": 8,
+  "categoria": "AD Azure",
+  "titulo": "Compreensão da Solicitação",
+  "pergunta": "O operador compreendeu corretamente a solicitação apresentada pelo aluno?",
+  "criterio": "Validar se realizou sondagem suficiente para identificar a necessidade real do contato, o sistema envolvido, o produto, o processo e o objetivo do usuário antes de iniciar orientações, direcionamentos ou abertura de chamados.",
+  "peso": 0,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 9,
+  "categoria": "AD Azure",
+  "titulo": "Acesso ao Login",
+  "pergunta": "Aluno informa que não consegue logar. O operador realizou os questionamentos necessários e orientou corretamente?",
+  "criterio": "Validar se o operador confirmou que o acesso é realizado utilizando e-mail educacional e senha do Portal do Aluno. Confirmar se realizou questionamentos básicos de acesso antes de qualquer direcionamento ou abertura de chamado.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 10,
+  "categoria": "AD Azure",
+  "titulo": "Licença do Office",
+  "pergunta": "Aluno informa que não consegue acesso ao Office. O operador validou corretamente a licença educacional e realizou as orientações?",
+  "criterio": "Validar se consultou no Azure o tipo de licença vinculada ao aluno (A1 ou A3), considerando possíveis licenças ativas. Confirmar se a licença corresponde corretamente ao status acadêmico no Lyceum e orientar o tipo de acesso permitido conforme a licença identificada.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 11,
+  "categoria": "AD Azure",
+  "titulo": "UpToDate e Biblioteca",
+  "pergunta": "Aluno entra em contato informando que não consegue acesso ao UpToDate ou outro aplicativo disponível dentro da biblioteca. O operador realizou corretamente as verificações e orientações?",
+  "criterio": "Validar se o acesso solicitado corresponde a sistemas internos disponibilizados pela Biblioteca. Para aplicativos internos vinculados à Biblioteca não prestamos suporte técnico direto. Orientar contato diretamente com a Biblioteca utilizando os canais oficiais disponíveis.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 12,
+  "categoria": "AD Azure",
+  "titulo": "Acesso à Biblioteca",
+  "pergunta": "Aluno informa que não consegue acesso à Biblioteca (bloqueio). O operador realizou corretamente as validações antes da tratativa?",
+  "criterio": "Solicitar evidência do erro apresentado. Validar se o aluno está utilizando o e-mail correto. Verificar situação acadêmica e licença educacional. Caso necessário, seguir com abertura de chamado. Se identificado erro no e-mail informado, orientar correção do acesso.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 13,
+  "categoria": "AD Azure",
+  "titulo": "Instalação do Office",
+  "pergunta": "Aluno solicita orientações para instalar o Office. O operador realizou corretamente as verificações e orientações?",
+  "criterio": "Validar inicialmente se o aluno possui licença elegível. Orientar acesso pelo Portal do Aluno através do menu lateral do Office ou pelo Canvas acessando a opção Office 365 para ativação e instalação.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 14,
+  "categoria": "AD Azure",
+  "titulo": "Acesso SGPP ou SGPA",
+  "pergunta": "Aluno informa que não consegue acesso ao SGPP ou SGPA. O operador realizou corretamente as verificações e orientações?",
+  "criterio": "Validar que o acesso ocorre utilizando e-mail educacional e senha do Portal do Aluno. Confirmar existência da conta no Azure antes de qualquer direcionamento.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+},
+{
+  "id": 15,
+  "categoria": "AD Azure",
+  "titulo": "Documentos SGPP ou SGPA",
+  "pergunta": "Aluno informa que não consegue visualizar documentos dentro do SGPP ou SGPA. O operador identificou corretamente o escopo?",
+  "criterio": "Validar em qual curso o aluno está inscrito. O suporte contempla apenas o acesso ao sistema. Após login realizado, documentos e conteúdos disponibilizados devem ser tratados diretamente com o responsável pela atividade ou curso.",
+  "peso": 20,
+  "avaliacao": "SIM/NÃO"
+}
+]
